@@ -8,5 +8,7 @@ Live update feature allow to directly update the render settings when changing a
 
 An other feature is creation of camera with default settings (to set in the preference panel of the addon) or with current scene render settings.
 
+[Here's a demonstration video of the addon](https://www.youtube.com/watch?v=GuB7rcIjgck&feature=youtu.be)
+
 
 
